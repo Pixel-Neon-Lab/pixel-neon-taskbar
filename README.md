@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Pixel-Neon-Lab/pixel-neon-taskbar/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/Pixel-Neon-Lab/pixel-neon-taskbar?label=download&color=ff4fd8"></a>
+  <a href="https://github.com/Sev7nOfNine/pixel-neon-taskbar/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/Sev7nOfNine/pixel-neon-taskbar?label=download&color=ff4fd8"></a>
   <img alt="Windows 11" src="https://img.shields.io/badge/Windows-11-3de0d0">
   <img alt="Rust" src="https://img.shields.io/badge/made%20with-Rust-b77cff">
   <a href="LICENSE"><img alt="License: GPL-3.0" src="https://img.shields.io/badge/license-GPL--3.0-ffb347"></a>
@@ -46,7 +46,7 @@ written from scratch in Rust, with one thing TranslucentTB could not do: **it re
 
 ## Install
 
-1. Download `PixelNeonTaskbar-Setup-1.0.0.exe` from the [latest release](https://github.com/Pixel-Neon-Lab/pixel-neon-taskbar/releases/latest).
+1. Download `PixelNeonTaskbar-Setup-1.0.0.exe` from the [latest release](https://github.com/Sev7nOfNine/pixel-neon-taskbar/releases/latest).
 2. Run it. It installs to `Program Files` (administrator rights are asked once; the app itself runs without them).
 3. Tick "Start with Windows" if you want it to start hidden near the clock.
 
